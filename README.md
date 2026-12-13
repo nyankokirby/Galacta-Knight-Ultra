@@ -13,6 +13,7 @@
 
 ## 이용 안내 (Permissions)
 * 개인 플레이 용도로만 사용 가능합니다. 자유롭게 다운로드하여 플레이하실 수 있습니다.
+* 모드 관련 컨텐츠 업로드 시 @nyankokirby 를 남겨주세요.
 * 제작자의 명시적인 허락 없이 타 사이트 재업로드, 무단 배포 및 다른 모드팩에 포함하는 행위를 금지합니다.
 
 # Galacta-Knight-Ultra
@@ -24,4 +25,5 @@ A hard mode mod of Galacta Knight in Kirby's Return to Dream Land Deluxe.
 
 ## Permissions / 이용 안내
 - **Personal use only.** You are free to download and use this mod for personal gameplay.
+- Please credit @nyankokirby when uploading content related to the mod.
 - **Do not re-upload or redistribute** these files to other websites, mod packs, or platforms without explicit permission.
